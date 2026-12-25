@@ -28,7 +28,11 @@ def claude(prompt, folder, model, skill, turns):
 
 
 def one(job):
-    folder = Path(tempfile.mkdtemp(prefix="floop-"))
+    with tempfile.TemporaryDirectory(prefix="floop-") as d:
+        return run_job(job, Path(d))
+
+
+def run_job(job, folder):
     if job["kind"] == "cases":
         case = json.loads((HERE / "cases.json").read_text())[job["case"]]
         make_data.__dict__[job["case"]](folder)

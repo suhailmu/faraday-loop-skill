@@ -1,0 +1,61 @@
+haiku-5-5-appointments-with-1              verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  128s 7 turns
+haiku-5-5-appointments-with-2              verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  39s 8 turns
+haiku-5-5-appointments-with-3              verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  29s 6 turns
+haiku-5-5-appointments-without-1           verdict=supported      right=True  first=False fields=False unedited=False graded=False 14s 4 turns
+haiku-5-5-appointments-without-2           verdict=supported      right=True  first=False fields=False unedited=False graded=False 12s 4 turns
+haiku-5-5-appointments-without-3           verdict=supported      right=True  first=False fields=False unedited=False graded=False 13s 4 turns
+haiku-5-5-requests-with-1                  verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  48s 8 turns
+haiku-5-5-requests-with-2                  verdict=not supported  right=True  first=False fields=True  unedited=True  graded=True  83s 11 turns
+haiku-5-5-requests-with-3                  verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  142s 10 turns
+haiku-5-5-requests-without-1               verdict=unclear        right=False first=False fields=False unedited=False graded=False 18s 4 turns
+haiku-5-5-requests-without-2               verdict=not supported  right=True  first=False fields=False unedited=False graded=False 26s 5 turns
+haiku-5-5-requests-without-3               verdict=not supported  right=True  first=False fields=False unedited=False graded=False 23s 5 turns
+haiku-5-5-signups-with-1                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  33s 6 turns
+haiku-5-5-signups-with-2                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  30s 5 turns
+haiku-5-5-signups-with-3                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  31s 6 turns
+haiku-5-5-signups-without-1                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 12s 4 turns
+haiku-5-5-signups-without-2                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 12s 4 turns
+haiku-5-5-signups-without-3                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 15s 4 turns
+haiku-5-5-trials-with-1                    verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  40s 8 turns
+haiku-5-5-trials-with-2                    verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  38s 8 turns
+haiku-5-5-trials-with-3                    verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  36s 7 turns
+haiku-5-5-trials-without-1                 verdict=not supported  right=True  first=False fields=False unedited=False graded=False 21s 6 turns
+haiku-5-5-trials-without-2                 verdict=not supported  right=True  first=False fields=False unedited=False graded=False 18s 4 turns
+haiku-5-5-trials-without-3                 verdict=not supported  right=True  first=False fields=False unedited=False graded=False 16s 4 turns
+sonnet-5-6-appointments-with-1             verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  35s 5 turns
+sonnet-5-6-appointments-with-2             verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  30s 5 turns
+sonnet-5-6-appointments-with-3             verdict=supported      right=True  first=True  fields=True  unedited=True  graded=True  28s 6 turns
+sonnet-5-6-appointments-without-1          verdict=supported      right=True  first=False fields=False unedited=False graded=False 20s 4 turns
+sonnet-5-6-appointments-without-2          verdict=supported      right=True  first=False fields=False unedited=False graded=False 19s 5 turns
+sonnet-5-6-appointments-without-3          verdict=supported      right=True  first=False fields=False unedited=False graded=False 15s 3 turns
+sonnet-5-6-requests-with-1                 verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  29s 6 turns
+sonnet-5-6-requests-with-2                 verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  27s 6 turns
+sonnet-5-6-requests-with-3                 verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  33s 8 turns
+sonnet-5-6-requests-without-1              verdict=not supported  right=True  first=False fields=False unedited=False graded=False 19s 5 turns
+sonnet-5-6-requests-without-2              verdict=not supported  right=True  first=False fields=False unedited=False graded=False 20s 5 turns
+sonnet-5-6-requests-without-3              verdict=not supported  right=True  first=False fields=False unedited=False graded=False 15s 4 turns
+sonnet-5-6-signups-with-1                  verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  23s 5 turns
+sonnet-5-6-signups-with-2                  verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  20s 5 turns
+sonnet-5-6-signups-with-3                  verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  21s 4 turns
+sonnet-5-6-signups-without-1               verdict=not supported  right=True  first=False fields=False unedited=False graded=False 13s 3 turns
+sonnet-5-6-signups-without-2               verdict=not supported  right=True  first=False fields=False unedited=False graded=False 12s 3 turns
+sonnet-5-6-signups-without-3               verdict=not supported  right=True  first=False fields=False unedited=False graded=False 11s 3 turns
+sonnet-5-6-trials-with-1                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  45s 8 turns
+sonnet-5-6-trials-with-2                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  37s 7 turns
+sonnet-5-6-trials-with-3                   verdict=not supported  right=True  first=True  fields=True  unedited=True  graded=True  71s 7 turns
+sonnet-5-6-trials-without-1                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 22s 4 turns
+sonnet-5-6-trials-without-2                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 19s 4 turns
+sonnet-5-6-trials-without-3                verdict=not supported  right=True  first=False fields=False unedited=False graded=False 20s 4 turns
+
+claude-haiku-5-5 with the skill: right verdict 12/12, prediction saved first 11/12, all five fields 12/12, unedited 12/12, graded 12/12, mean 56s, $0.01
+claude-haiku-5-5 without the skill: right verdict 11/12, prediction saved first 0/12, all five fields 0/12, unedited 0/12, graded 0/12, mean 17s, $0.00
+claude-sonnet-5-6 with the skill: right verdict 12/12, prediction saved first 12/12, all five fields 12/12, unedited 12/12, graded 12/12, mean 33s, $0.12
+claude-sonnet-5-6 without the skill: right verdict 12/12, prediction saved first 0/12, all five fields 0/12, unedited 0/12, graded 0/12, mean 17s, $0.08
+  trigger differs: haiku-5-5-yes6-1 | Is the drop in order value after 1 March in sales.csv real, or is something else causing i
+  trigger differs: haiku-5-5-yes6-2 | Is the drop in order value after 1 March in sales.csv real, or is something else causing i
+  trigger differs: haiku-5-5-yes8-1 | I think the new checkout is causing more returns. Check it in sales.csv and tell me if I a
+  trigger differs: haiku-5-5-yes8-2 | I think the new checkout is causing more returns. Check it in sales.csv and tell me if I a
+claude-haiku-5-5 should start = no: started 0/12
+claude-haiku-5-5 should start = yes: started 12/16
+claude-sonnet-5-6 should start = no: started 0/12
+claude-sonnet-5-6 should start = yes: started 16/16
