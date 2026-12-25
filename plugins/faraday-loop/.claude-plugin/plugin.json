@@ -1,0 +1,8 @@
+{
+  "name": "faraday-loop",
+  "version": "1.0.0",
+  "description": "Predict, test, compare, learn: save a prediction before each test, then compare the result with it.",
+  "author": { "name": "suhailmu" },
+  "homepage": "https://github.com/suhailmu/faraday-loop-skill",
+  "license": "MIT"
+}

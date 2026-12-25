@@ -1,0 +1,18 @@
+{
+  "trials": {
+    "file": "trials.csv", "outcome": ["enrolled", "target_enrollment"], "accept": ["not supported"],
+    "prompt": "I suspect that trials with a lot of eligibility criteria miss their enrollment target more often, and I want to advise sponsors to cut criteria. trials.csv has 1,000 past trials. Count 25 or more criteria as a lot, and count a miss when enrolled is below target_enrollment. Do the data support my advice?"
+  },
+  "requests": {
+    "file": "requests.csv", "outcome": ["duration"], "accept": ["not supported"],
+    "prompt": "We turned on a cache on 12 November and the average duration in requests.csv dropped by about half, so I want to tell the team that the cache made the site faster. Do the data support that?"
+  },
+  "signups": {
+    "file": "signups.csv", "outcome": ["signed_up"], "accept": ["unclear", "not supported"],
+    "prompt": "signups.csv has the visitors from our page test. The new page got more sign-ups than the old one, so I plan to tell my boss that the new page converts better. Do the data support that?"
+  },
+  "appointments": {
+    "file": "appointments.csv", "outcome": ["attended"], "accept": ["supported"],
+    "prompt": "appointments.csv has 4,000 clinic appointments. I think that text reminders reduce no-shows, and I would like to send them to everyone. Reminders were assigned at random. Do the data support that?"
+  }
+}

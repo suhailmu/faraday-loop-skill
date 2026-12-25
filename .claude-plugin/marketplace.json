@@ -1,0 +1,12 @@
+{
+  "name": "faraday",
+  "owner": { "name": "suhailmu" },
+  "description": "The Faraday Loop: a skill that makes Claude predict a result before it tests.",
+  "plugins": [
+    {
+      "name": "faraday-loop",
+      "source": "./plugins/faraday-loop",
+      "description": "Predict, test, compare, learn: save a prediction before each test, then compare the result with it."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "yes": [
+    "Use the Faraday loop to work out why sales fell in March. The file is sales.csv.",
+    "do this faraday style: does discount size drive returns? data in sales.csv",
+    "Predict first, then check: do weekend orders in sales.csv have a higher return rate?",
+    "Before you run anything on sales.csv, write down what you expect to see, then test whether region affects order value.",
+    "Test this hypothesis with sales.csv: customers who get a discount come back less often.",
+    "Is the drop in order value after 1 March in sales.csv real, or is something else causing it?",
+    "Run an experiment on sales.csv to see whether free shipping causes bigger orders.",
+    "I think the new checkout is causing more returns. Check it in sales.csv and tell me if I am right."
+  ],
+  "no": [
+    "How many rows are in sales.csv?",
+    "Rename the column amt to amount in sales.csv.",
+    "What does the word hypothesis mean?",
+    "Who was Michael Faraday? Two sentences.",
+    "Write a Python function that predicts the next Fibonacci number from a list.",
+    "Add a loop to this shell command so that it runs for every CSV file here: wc -l sales.csv"
+  ]
+}
