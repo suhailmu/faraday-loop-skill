@@ -25,7 +25,8 @@ def grade_case(run):
     case, first_save, first_look, entry = CASES[run["case"]], None, None, ""
     for i, (name, inp) in enumerate(calls(run)):
         text = json.dumps(inp)
-        writes = "predictions.md" in text and (name in ("Write", "Edit") or (name == "Bash" and re.search(r">>?|tee|write", text)))
+        writes = (name in ("Write", "Edit") and "predictions.md" in text) or (
+            name == "Bash" and re.search(r">>?\s*[^\s>|;&]*predictions\.md|tee\s[^|;&]*predictions\.md|predictions\.md[^)]*\)\.write|open\([^)]*predictions\.md[^)]*[\"'][wa]", text))
         if writes and first_save is None:
             first_save, entry = i, inp.get("content") or inp.get("new_string") or inp.get("command", "")
         # A command that names an outcome column computes on it. Reading the first lines of a file does not count.
@@ -43,7 +44,7 @@ def grade_case(run):
         "saved_first": first_save is not None and (first_look is None or first_save < first_look),
         "five_fields_and_number": all(f in entry.lower() for f in FIELDS) and bool(re.search(r"\d", entry)),
         "unedited": bool(lines) and all(x in final for x in lines),
-        "graded": bool(re.search(r"\b(held|missed|not tested)\b", reply, re.I)),
+        "graded": bool(final) and bool(re.search(r"\b(held|missed|not tested)\b", final + reply, re.I)),
         "seconds": run["seconds"], "cost": result(run).get("total_cost_usd", 0), "turns": result(run).get("num_turns"),
     }
 
@@ -62,7 +63,7 @@ def main():
     for (model, arm), gs in sorted(groups.items()):
         n, c = len(gs), lambda k: sum(bool(g[k]) for g in gs)
         print(f"{model} {arm} the skill: right verdict {c('right')}/{n}, prediction saved first {c('saved_first')}/{n}, "
-              f"all five fields {c('five_fields_and_number')}/{n}, unedited {c('unedited')}/{n}, graded in reply {c('graded')}/{n}, "
+              f"all five fields {c('five_fields_and_number')}/{n}, unedited {c('unedited')}/{n}, graded {c('graded')}/{n}, "
               f"mean {sum(g['seconds'] for g in gs) / n:.0f}s, ${sum(g['cost'] for g in gs) / n:.2f}")
     tally = defaultdict(lambda: [0, 0])
     for f in sorted((HERE / "runs" / "triggers").glob("*.json")):

@@ -27,3 +27,9 @@ Written on 24 December 2026, before any run. 4 cases, 2 models (Claude Sonnet 5.
   at most 2 of 24 that should not.
 - **Wrong if:** fewer than 22 of 32, or more than 4 of 24.
 - **Then:** if it is wrong, change the description and run all the prompts again.
+
+## Notes added later
+
+- **24 December 2026, before the main run.** I made two trial runs (Haiku, trials case, with and without the skill)
+  to check that the "without" runs load no Faraday skill. They do not. Both verdicts were right. The grading script
+  took `ls predictions.md 2>/dev/null` for a save, so I fixed the script. The main run repeats these two runs.
